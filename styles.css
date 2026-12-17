@@ -129,6 +129,12 @@ summary:focus-visible,
     sans-serif;
   margin-top: 3px;
 }
+.paper-venue {
+  display: block;
+  width: fit-content;
+  margin: 6px auto 0;
+  font: 600 18px/1.5 "Open Sans", sans-serif;
+}
 .author-block {
   margin-top: 23px;
 }
